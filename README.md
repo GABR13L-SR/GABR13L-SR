@@ -10,9 +10,9 @@ Aqui estão os patches `.xdelta` disponíveis para download. Clique no nome do j
 
 | Jogo | Plataforma | Serial / Região | Idioma Base | Status | Repositório |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Champions: Return to Arms** | PS2 | `SLUS-20973` (USA v2.00) | Inglês | ✅ v1.0 | [Acessar Projeto](https://github.com) |
-| **Champions of Norrath** | PS2 | `SLUS-20565` (USA DVD-9) | Inglês | ✅ v1.0 | [Acessar Projeto](https://github.com) |
-| **True Crime: New York City** | PS2 | `SLES-53618` (Europe FrEsIt) | Espanhol | ✅ v1.0 | [Acessar Projeto](https://github.com) |
+| **Champions: Return to Arms** | PS2 | `SLUS-20973` (USA v2.00) | Inglês | ✅ v1.0 | [Acessar Projeto]([https://github.com](https://github.com/GABR13L-SR/Champions-Return-to-Arms-PTBR-PS2)) |
+| **Champions of Norrath** | PS2 | `SLUS-20565` (USA DVD-9) | Inglês | ✅ v1.0 | [Acessar Projeto]([https://github.com](https://github.com/GABR13L-SR/Champions-of-Norrath-PTBR-PS2)) |
+| **True Crime: New York City** | PS2 | `SLES-53618` (Europe FrEsIt) | Espanhol | ✅ v1.0 | [Acessar Projeto]([https://github.com](https://github.com/GABR13L-SR/True-Crime-New-York-City-PTBR-PS2)) |
 
 ---
 
