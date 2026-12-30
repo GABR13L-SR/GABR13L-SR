@@ -1,4 +1,4 @@
-# Olá, eu sou o Gabriel 👋
+# Olá, eu sou o GABR13L-SR 👋
 
 Desenvolvedor, entusiasta de engenharia reversa e criador de traduções (ROMhacking) de jogos clássicos do **PlayStation 2** para o **Português do Brasil (PT-BR)**.
 
